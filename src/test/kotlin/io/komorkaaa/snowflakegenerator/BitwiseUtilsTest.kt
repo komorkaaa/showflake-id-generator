@@ -1,4 +1,4 @@
-package io.maksymdobrynin.snowflakegenerator
+package io.komorkaaa.snowflakegenerator
 
 import org.assertj.core.api.Assertions.assertThat
 import org.assertj.core.api.Assertions.assertThatCode

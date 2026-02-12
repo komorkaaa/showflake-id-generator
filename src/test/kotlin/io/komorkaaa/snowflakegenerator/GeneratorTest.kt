@@ -1,4 +1,4 @@
-package io.maksymdobrynin.snowflakegenerator
+package io.komorkaaa.snowflakegenerator
 
 import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.coroutineScope
